@@ -57,6 +57,10 @@ su -c ktsrmenu -p 1
 
 ```
 ktsrmenu -h
+
+or
+
+su -c ktsrmenu -h
 ```
 
 # That's it for now. Thanks for reading and enjoy!
