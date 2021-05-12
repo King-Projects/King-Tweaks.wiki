@@ -46,8 +46,17 @@ su -c ktsrmenu
 E.G., 
 ```
 ktsrmenu -p 1
+
+or
+
+su -c ktsrmenu -p 1
 ```
 > (This command will apply latency profile).
 
+- To the help dialog:
+
+```
+ktsrmenu -h
+```
 
 # That's it for now. Thanks for reading and enjoy!
