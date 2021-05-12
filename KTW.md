@@ -42,6 +42,6 @@ or
 
 It also supports flags, such as **ktsrmenu -t**, which disable / enable thermal services according to their state, **ktsrmenu -p**, this command will change the profile without opening the CLI, needs a value between 1-6, every profile value is seen above (this may change with time).
 
-E.G., ktsrmenu -p 1 (This command will apply latency profile).
+E.G., **ktsrmenu -p 1** (This command will apply latency profile).
 
 That's it for now. Thanks for reading and enjoy!
