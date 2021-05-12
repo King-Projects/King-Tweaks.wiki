@@ -33,6 +33,7 @@
 - Our CLI still WIP, as the module itself, constant changes are made to it on our way to give the users the best experience. To call the CLI you just need to enter the following command(s) and hit enter:
 
 **su**
+
 **ktsrmenu**
 
 or 
