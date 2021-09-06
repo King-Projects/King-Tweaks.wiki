@@ -30,7 +30,7 @@
 
 * CLI 
 
-> Our CLI still WIP, as the module itself, constant changes are made to it on our way to give the users the best experience. To call the CLI you just need to enter the following command(s) and hit enter:
+> Our CLI still in a early phase, just as the module itself, constant changes are made to it on our way to give the users the best experience possible. To call the CLI you just need to enter the following command(s) and hit enter on the keyboard:
 
 ```
 su
@@ -41,7 +41,24 @@ or
 su -c ktsrmenu
 ```
 
-> It also supports flags, such as **ktsrmenu -t**, which disable / enable thermal services according to their state, **ktsrmenu -p**, this command will change the profile without opening the CLI, needs a value between 1-6, every profile value is seen above (profile values may change with time).
+# Shortcuts 
+
+- Thermal state
+
+> CLI also support flags, such as **ktsrmenu -t 1/0**, which enable / disable thermal services according to the value inserted.
+
+E.G., 
+```
+ktsrmenu -t 1 (to enable)
+
+or
+
+su -c ktsrmenu -t 0 (to disable)
+```
+
+- Profiles
+
+> **ktsrmenu -p**, this command will change the profile without opening the CLI, needs a value between 1-6, every profile value is seen above (profile values may change with new updates.)
 
 E.G., 
 ```
@@ -51,9 +68,9 @@ or
 
 su -c ktsrmenu -p 1
 ```
-> (This command will apply latency profile).
+> (This command will apply latency profile)
 
-- To the help dialog:
+- Help dialog
 
 ```
 ktsrmenu -h
@@ -61,6 +78,18 @@ ktsrmenu -h
 or
 
 su -c ktsrmenu -h
+```
+
+- Free RAM
+
+> There's also a shortcut to run the "Free ram" options, (these are in augmentative order, higher means more agressive) as described above:
+
+```
+ktsrmenu -f 1
+
+or
+
+su -c ktsrmenu -f 2 (or 3)
 ```
 
 # That's it for now. Thanks for reading and enjoy!
